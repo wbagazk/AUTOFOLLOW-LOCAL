@@ -13,6 +13,46 @@ Node.js 18 or newer and your own cookies.
 [اردو](readme/ur.md) · [বাংলা](readme/bn.md) ·
 [Tiếng Việt](readme/vi.md) · [ไทย](readme/th.md)
 
+## Preview
+
+Screenshots use sample/demo data.
+
+**Worker (desktop)** — balance, tasks, Auto-Pilot control, settings, log.
+
+![Worker desktop](screenshoot/worker-desktop.svg)
+
+**Worker (mobile)** — bottom navigation on phones.
+
+![Worker mobile](screenshoot/worker-mobile.svg)
+
+**Wallet** — balance, withdrawal methods, history.
+
+![Wallet desktop](screenshoot/wallet-desktop.svg)
+
+**Account** — PR.Social profile and linked Instagram account.
+
+![Account desktop](screenshoot/account-desktop.svg)
+
+**Login** — sign in with PR.Social cookies, guide button included.
+
+![Login desktop](screenshoot/login-desktop.svg)
+
+**Cookies (mobile)** — switch PR.Social account, add Instagram cookies.
+
+![Cookies mobile](screenshoot/cookies-mobile.svg)
+
+**Connect Instagram popup** — closable, with a banner until connected.
+
+![Instagram popup mobile](screenshoot/popup-mobile.svg)
+
+**Guide (desktop)** — detailed, to-the-point help in your language.
+
+![Guide desktop](screenshoot/guide-desktop.svg)
+
+**Guide (mobile)**
+
+![Guide mobile](screenshoot/guide-mobile.svg)
+
 ## Contents
 
 1. [What this program does](#1-what-this-program-does)
